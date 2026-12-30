@@ -1,17 +1,17 @@
 Package: domino-proxy
-Version: 2.0.0-1
+Version: 2.0.1-1
 Section: net
 Priority: optional
 Architecture: all
 Maintainer: KJaebye <KJaebye@users.noreply.github.com>
-Installed-Size: 69775
+Installed-Size: 70000
 Depends: curl, openssh-client
 Recommends: sudo, systemd
 Homepage: https://github.com/KJaebye/domino
 Description: Proxy configuration management and independent SSH deployment
  Installs the Domino CLI with native executables for Linux and macOS.
  Local proxy initialization is explicit: run domino-install as a normal user.
-Filename: pool/main/d/domino-proxy/domino-proxy_2.0.0-1_all.deb
-Size: 42396470
-SHA256: fc636d7c6c1a8e409cf33c25424fc990520cccc36cadfa85beed1bdf1a01d8a4
+Filename: pool/main/d/domino-proxy/domino-proxy_2.0.1-1_all.deb
+Size: 42530506
+SHA256: 0cc81b12a8c82b2137cdc2fe8512b86f590b5e13cf5ede7a497e94019829442d
 
